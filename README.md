@@ -1,30 +1,40 @@
 ### About Me
 
-I'm Niken, an aspiring backend developer on a journey of constant personal and professional growth. With over a year of hands-on experience, I've made meaningful contributions to organizations, creating a positive impact. Key career highlights include:
+Hi, I'm Niken, a Fullstack Software Engineer with over two years of experience building high-performance applications for international companies in Japan and Singapore.
 
-1. [GPV Reserve of Endowment Policy with Monthly and Anually Valuation](https://github.com/nikenhpsr/data-related-projects/blob/main/Python/GPV%20Reserve%20of%20Endowment%20Policy%20with%20Monthly%20and%20Anually%20Valuation/GPV_Reserve.ipynb) - Python
+My passion lies in creating robust, user-centric solutions, from complex web platforms to advanced real-time communication systems.
 
-2. [Feastival - Event Discovery App](https://feastival.fun) - TypeScript, Nextjs
+---
 
-3. [Media Maven - Simple News Blog](https://news-app.nikenhapsari.my.id/) - TypeScript, React
+#### Areas of Expertise
 
-4. [Personal Website](https://nikenhapsari.my.id) - Astro
-   
-5. [Curagan API](https://curagan-frontend.vercel.app/) - Typescript, Nextjs, Prisma 
+-   **Fullstack Web Development:**
+    -   Designing and building scalable, data-intensive web applications from front to back.
+    -   Focusing on performance optimization to enhance the user journey.
 
-6. [Whizchat - Realtime Chat App](https://github.com/nikenhpsr/realtime-chat-app) - TypeScript, React, Prisma, Redis, GraphQL
+-   **Real-Time Communication:**
+    -   Engineering video conferencing, voice call, and chat applications using **WebSockets** and **WebRTC**.
+    -   Implementing video and audio codec/processing for clear and efficient media streaming.
 
-Some projects had a server plan that has been terminated. You can preview it on this [slide](https://docs.google.com/presentation/d/1kYDi7nG_CIBpD5FPhoXuIoWiT_u7HOhf2HtGM8kifys/edit?usp=sharing).
+-   **Cross-Platform Desktop Applications:**
+    -   Developing native-like desktop experiences using **Electron**.
+
+---
+
+#### Core Technology Stack
+
+-   **Frontend & Desktop:** TypeScript, JavaScript, React, Next.js, Electron
+-   **Backend & Real-Time:** Node.js, WebSockets, WebRTC
+-   **Databases:** PostgreSQL, MongoDB
 
 ### 📫 How to Reach Me
 
 You can connect with me on:
 
-- 🔸 [GitHub](https://github.com/nikenhpsr)
-- 🔗 [LinkedIn](https://linkedin.com/in/nikenhapsari)
-- ✉️ Email: hpsri.niken@gmail.com
-- 🐦 Twitter: @kenhpsr
-- 📊 Portfolio: [Personal Web](https://nikenhapsari.my.id/)
+-   🔸 [GitHub](https://github.com/nikenhpsr)
+-   🔗 [LinkedIn](https://linkedin.com/in/nikenhapsari)
+-   ✉️ Email: hpsri.niken@gmail.com
+-   📊 Portfolio: [Personal Web](https://nikenhapsari.my.id/)
 
 <!-- ### ⚙️ Skills
 
@@ -44,7 +54,7 @@ You can connect with me on:
 | ![Next JS](https://img.shields.io/badge/Next-black?style=for-the-badge&logo=next.js&logoColor=white) | Intermediate |
 | ![Vue.js](https://img.shields.io/badge/vuejs-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) | Beginner |
 | ![Nuxtjs](https://img.shields.io/badge/Nuxt-002E3B?style=for-the-badge&logo=nuxtdotjs&logoColor=#00DC82) | Beginner |
-
+-->
 
 | Tool              |
 |-------------------|
@@ -52,13 +62,13 @@ You can connect with me on:
 | ![RabbitMQ](https://img.shields.io/badge/rabbitmq-%23FF6600.svg?style=for-the-badge&logo=rabbitmq&logoColor=white)|
 | ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white) |
 | ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) |
-| ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) | -->
+| ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) | 
 
 ### 🚀 My GitHub Stats
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nikenhpsr&layout=compact&theme=dark)
 
-<!-- [![My GitHub stats](https://github-readme-stats.vercel.app/api?username=nikenhpsr&count_private=true&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats) -->
+[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=nikenhpsr&count_private=true&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats)
 
 <!--
 ## Tech Stack
