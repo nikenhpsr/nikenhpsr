@@ -34,7 +34,7 @@ You can connect with me on:
 -   🔸 [GitHub](https://github.com/nikenhpsr)
 -   🔗 [LinkedIn](https://linkedin.com/in/nikenhapsari)
 -   ✉️ Email: hpsri.niken@gmail.com
--   📊 Portfolio: [Personal Web](https://nikenhapsari.my.id/)
+<!-- -   📊 Portfolio: [Personal Web](https://nikenhapsari.my.id/) -->
 
 <!-- ### ⚙️ Skills
 
@@ -66,9 +66,9 @@ You can connect with me on:
 | ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) | 
 -->
 
-### 🚀 My GitHub Stats
+<!-- ### 🚀 My GitHub Stats
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nikenhpsr&layout=compact&theme=dark)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=nikenhpsr&layout=compact&theme=dark) -->
 
 <!--[![My GitHub stats](https://github-readme-stats.vercel.app/api?username=nikenhpsr&count_private=true&show_icons=true&theme=dark)](https://github.com/anuraghazra/github-readme-stats) -->
 
