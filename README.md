@@ -34,7 +34,7 @@ You can connect with me on:
 -   🔸 [GitHub](https://github.com/nikenhpsr)
 -   🔗 [LinkedIn](https://linkedin.com/in/nikenhapsari)
 -   ✉️ Email: hpsri.niken@gmail.com
-<!-- -   📊 Portfolio: [Personal Web](https://nikenhapsari.my.id/) -->
+-   📊 Portfolio: [Personal Web](https://nikenhapsari.my.id/)
 
 <!-- ### ⚙️ Skills
 
